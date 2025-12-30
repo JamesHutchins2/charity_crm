@@ -1,0 +1,131 @@
+{
+  "FormID": {
+    "code": "FormID",
+    "title": "Form / return identifier",
+    "description": "Identifier used in the open-data extract to indicate which CRA return/form record the row comes from (e.g., T3010 / Schedule 6 context)."
+  },
+  "SectionUsed": {
+    "code": "SectionUsed",
+    "title": "Financial section used",
+    "description": "Indicates whether the charity completed Section D (Financial information) or Schedule 6 (Detailed financial information)."
+  },
+
+  "4020": {
+    "code": "4020",
+    "title": "Accounting method",
+    "description": "Accounting method used for the financial information (cash basis vs accrual basis)."
+  },
+  "4050": {
+    "code": "4050",
+    "title": "Owns land/buildings",
+    "description": "Whether the charity owns land, buildings, or both."
+  },
+
+  "4100": { "code": "4100", "title": "Cash, bank accounts and short-term investments", "description": "Total cash, bank balances, and short-term investments held at fiscal year-end (Schedule 6 detailed assets)." },
+  "4101": { "code": "4101", "title": "Cash/bank/short-term investments — in Canada (subset)", "description": "Subset/breakdown of line 4100 for amounts held in Canada (Schedule 6 breakdown field)." },
+  "4102": { "code": "4102", "title": "Cash/bank/short-term investments — outside Canada (subset)", "description": "Subset/breakdown of line 4100 for amounts held outside Canada (Schedule 6 breakdown field)." },
+
+  "4110": { "code": "4110", "title": "Amounts receivable", "description": "Amounts owed to the charity at fiscal year-end (e.g., receivables) (Schedule 6 detailed assets)." },
+  "4120": { "code": "4120", "title": "Inventory", "description": "Value of inventory held at fiscal year-end (Schedule 6 detailed assets)." },
+  "4130": { "code": "4130", "title": "Prepaid expenses and deferred charges", "description": "Prepaid expenses/deferred charges recorded at fiscal year-end (Schedule 6 detailed assets; typically accrual-based items)." },
+  "4140": { "code": "4140", "title": "Investments", "description": "Value of investments held at fiscal year-end (Schedule 6 detailed assets)." },
+
+  "4150": { "code": "4150", "title": "Land and buildings", "description": "Value of land/buildings held at fiscal year-end (Schedule 6 detailed assets)." },
+  "4155": { "code": "4155", "title": "Other capital assets", "description": "Value of other capital assets (e.g., equipment/furniture/vehicles) at fiscal year-end (Schedule 6 detailed assets)." },
+  "4157": { "code": "4157", "title": "Land/buildings used in charitable activities or administration (subset)", "description": "Subset/breakdown of land/buildings that are used directly in charitable activities or administration (Schedule 6 breakdown field)." },
+  "4158": { "code": "4158", "title": "Land/buildings not used directly in charitable activities or administration (subset)", "description": "Subset/breakdown of land/buildings not used directly in charitable activities or administration (Schedule 6 breakdown field)." },
+
+  "4160": { "code": "4160", "title": "Other investments / property (detailed assets)", "description": "Schedule 6 detailed-asset line used for certain investment/property categories reported separately in the detailed financial statements." },
+  "4165": { "code": "4165", "title": "Other investment property / other assets (detailed assets)", "description": "Schedule 6 detailed-asset line used for certain investment/property categories reported separately in the detailed financial statements." },
+
+  "4166": { "code": "4166", "title": "Accumulated amortization of capital assets", "description": "Total accumulated amortization (depreciation) for capital assets; offsets capital asset values and is typically negative." },
+  "4170": { "code": "4170", "title": "Other assets", "description": "Assets not captured above (may include valuables/works of art; may include prepaid expenses/restricted funds depending on accounting) (Schedule 6)." },
+
+  "4180": { "code": "4180", "title": "10-year gifts included in assets", "description": "Value of all 10-year gifts included in lines 4100–4170 (Schedule 6; older reporting line present in some datasets/years)." },
+  "4190": { "code": "4190", "title": "Property not used directly (for DQ / reporting)", "description": "Schedule 6 field used to capture property not used directly in charitable activities or administration (used in disbursement quota context/reporting)." },
+
+  "4200": { "code": "4200", "title": "Total assets", "description": "Total assets at cost to the charity (or FMV at time of donation for donated assets)." },
+  "4250": { "code": "4250", "title": "Assets not used in charitable activities (portion)", "description": "Total of any part of lines 4150, 4155, 4160, 4165, and 4170 that the charity did not use in its charitable activities." },
+
+  "4300": { "code": "4300", "title": "Accounts payable and accrued liabilities", "description": "Salaries/amounts owing, current portion of long-term debt, amounts due for goods/services received, and grants payable (excluding non-arm’s length amounts)." },
+  "4310": { "code": "4310", "title": "Deferred revenue", "description": "Amounts received to pay for goods/services not yet supplied (accrual basis only)." },
+  "4320": { "code": "4320", "title": "Amounts owing to non-arm’s length persons", "description": "Amounts owing to non-arm’s length persons (advances/loans/notes/mortgages, rent due, salaries payable, etc.)." },
+  "4330": { "code": "4330", "title": "Other liabilities", "description": "Other liabilities not included above (e.g., returnable grant portions; long-term debt such as loans/mortgages/notes)." },
+  "4350": { "code": "4350", "title": "Total liabilities", "description": "Total of lines 4300 to 4330." },
+
+  "4400": { "code": "4400", "title": "Non-arm’s length transactions (yes/no)", "description": "Whether the charity borrowed from, loaned to, or invested with any non-arm’s length persons in the fiscal period." },
+
+  "4490": { "code": "4490", "title": "Issued official donation receipts (yes/no)", "description": "Whether the charity issued official donation receipts for donations in the fiscal period." },
+  "4500": { "code": "4500", "title": "Receipted gifts (eligible amount)", "description": "Total eligible amount of gifts for which official donation receipts have been/will be issued (exclude gifts from other registered charities)." },
+  "4505": { "code": "4505", "title": "10-year gifts received (value)", "description": "Value of all 10-year gifts received (older reporting line present in some datasets/years)." },
+  "4510": { "code": "4510", "title": "Gifts from other registered charities", "description": "Total funds/value of property received from other registered charities." },
+
+  "4530": { "code": "4530", "title": "Other unreceipted gifts", "description": "Total amount of other gifts for which official donation receipts were not issued (excluding fundraising revenue, government revenue, and foreign-source revenue reported elsewhere)." },
+
+  "4540": { "code": "4540", "title": "Federal government revenue", "description": "Revenue received/earned from the federal government (grants/contributions/contracts for goods/services supplied directly to or on behalf of the federal government)." },
+  "4550": { "code": "4550", "title": "Provincial/territorial government revenue", "description": "Revenue received/earned from provincial/territorial governments (grants/contributions/contracts for goods/services supplied directly to or for their benefit)." },
+  "4560": { "code": "4560", "title": "Municipal/regional government revenue", "description": "Revenue received/earned from municipal/regional governments (grants/contributions/contracts for goods/services supplied directly to or for their benefit)." },
+
+  "4565": { "code": "4565", "title": "Received government revenue (yes/no)", "description": "Whether the charity received revenue from any level of government in Canada; if yes, must report an amount on line 4570." },
+  "4570": { "code": "4570", "title": "Total government revenue (Canada)", "description": "Total amount received from any level of government in Canada." },
+
+  "4571": { "code": "4571", "title": "Foreign-source receipted amounts", "description": "Total amounts from all sources outside Canada included on line 4500 (receipts issued/will be issued)." },
+  "4575": { "code": "4575", "title": "Foreign-source unreceipted amounts", "description": "Total amounts from all sources outside Canada for which official donation receipts were not issued." },
+
+  "4576": { "code": "4576", "title": "Impact investment income (subset of 4580)", "description": "Portion of line 4580 that is interest/other income from impact investments." },
+  "4577": { "code": "4577", "title": "Non-arm’s length investment income (subset of 4580)", "description": "Portion of line 4580 that is interest/investment income received from non-arm’s length persons." },
+
+  "4580": { "code": "4580", "title": "Interest and other investment income", "description": "Total interest and other investment income (exclude capital gains/losses)." },
+  "4590": { "code": "4590", "title": "Gross proceeds on disposition of assets", "description": "Gross amount received/earned on disposition of assets." },
+  "4600": { "code": "4600", "title": "Net gain/loss on disposition of assets", "description": "Net gain or loss on disposition of assets after removing costs of sale." },
+
+  "4610": { "code": "4610", "title": "Rental income", "description": "Gross income from renting land/buildings (including property used in charitable activities). Equipment leasing income is reported under other revenue." },
+  "4620": { "code": "4620", "title": "Memberships, dues and association fees (unreceipted)", "description": "Revenue from memberships/dues/association fees where no official donation receipts were issued." },
+
+  "4630": { "code": "4630", "title": "Fundraising revenue (gross, unreceipted)", "description": "Total gross fundraising revenue for which receipts were not issued (includes third-party fundraising); receipted fundraising gifts belong on line 4500." },
+  "4640": { "code": "4640", "title": "Sale of goods and services (gross)", "description": "Gross revenue from sale of goods/services to individuals/organizations (excluding amounts reported as government revenue or fundraising revenue)." },
+  "4650": { "code": "4650", "title": "Other revenue", "description": "Other revenue not included above (includes GST/HST and PST rebates if applicable, and leasing/rental of equipment/resources)." },
+  "4655": { "code": "4655", "title": "Specify other revenue types (text/meta)", "description": "Free-text/specification field describing what is included in line 4650." },
+
+  "4700": { "code": "4700", "title": "Total revenue", "description": "Total revenue (sum of the relevant revenue lines for the return section/schedule)." },
+
+  "4800": { "code": "4800", "title": "Advertising and promotion", "description": "Total paid/incurred for advertising/promotion (including promotion related to fundraising); consulting fees belong on 4860." },
+  "4810": { "code": "4810", "title": "Travel and vehicle", "description": "Total paid/incurred for travel, accommodation, and vehicle costs (gas/repairs/upkeep/lease payments)." },
+  "4820": { "code": "4820", "title": "Interest and bank charges", "description": "Total paid/incurred for interest and bank charges (e.g., interest portion of mortgage payments)." },
+  "4830": { "code": "4830", "title": "Licences, memberships and dues (expenses)", "description": "Total paid/incurred for licences, memberships, and dues (expense-side category)." },
+  "4840": { "code": "4840", "title": "Office supplies and expenses", "description": "Office supplies/expenses (postage, minor equipment, meeting expenses excl. accommodation, annual report prep/distribution), excluding amounts on 4800." },
+  "4850": { "code": "4850", "title": "Occupancy costs", "description": "Rent, mortgage payments (excluding interest), maintenance/repairs, utilities, taxes, and other premises costs." },
+  "4860": { "code": "4860", "title": "Professional and consulting fees", "description": "Professional/consulting services (legal, accounting, fundraising services, etc.)." },
+  "4870": { "code": "4870", "title": "Education and training", "description": "Education/training of staff and volunteers (courses, seminars, conferences)." },
+  "4880": { "code": "4880", "title": "Compensation", "description": "Total compensation to employees (wages/salaries/benefits as reported through the return’s schedule linkage)." },
+
+  "4890": { "code": "4890", "title": "Donated goods used in own activities (FMV)", "description": "FMV of donated goods used in the charity’s own activities (also reported in charitable expenditures line 5000)." },
+  "4891": { "code": "4891", "title": "Supplies and assets purchased (cost)", "description": "Cost of supplies and assets bought in the fiscal period (excluding capitalized assets)." },
+  "4900": { "code": "4900", "title": "Amortization (depreciation) expense", "description": "Amortization/depreciation expense for capitalized assets for the fiscal period." },
+  "4910": { "code": "4910", "title": "Research grants and scholarships (own activities)", "description": "Amounts paid for research grants/scholarships that were part of the charity’s own activities (not qualifying disbursements)." },
+  "4920": { "code": "4920", "title": "Other expenditures (residual category)", "description": "All other expenditures not included on 4800–4910 (excluding gifts to qualified donees and grants to non-qualified donees)." },
+  "4930": { "code": "4930", "title": "Specify other expenditures types (text/meta)", "description": "Free-text/specification field describing what is included in line 4920." },
+
+  "4950": { "code": "4950", "title": "Total expenditures (excl. qualifying disbursements)", "description": "Total of lines 4800–4920." },
+
+  "5000": { "code": "5000", "title": "Charitable activities expenditures", "description": "Portion of 4950 spent on charitable activities (excluding gifts to qualified donees / grants to non-qualified donees)." },
+  "5010": { "code": "5010", "title": "Management and administration expenditures", "description": "Portion of 4950 representing management/administration costs (board, accounting/audit, admin offices, grant applications, etc.)." },
+  "5020": { "code": "5020", "title": "Fundraising expenditures", "description": "Portion of 4950 representing fundraising expenses (including third-party fundraising costs)." },
+
+  "5030": { "code": "5030", "title": "Political activities expenditures (legacy line)", "description": "Legacy line historically used for political activities expenditures; later CRA revisions removed/blanked political-activities reporting and replaced it with different requirements." },
+
+  "5040": { "code": "5040", "title": "Other expenditures (breakdown of 4950)", "description": "Portion of 4950 representing other activities (e.g., returned grants; insurance premiums on donated life insurance policies, etc.)." },
+  "5045": { "code": "5045", "title": "Grants to non-qualified donees (grantees)", "description": "Total grants made to non-qualified donees during the fiscal period (cash and non-cash), as reported via Section C / related forms." },
+  "5050": { "code": "5050", "title": "Gifts to qualified donees", "description": "Total expenditures for gifts to qualified donees (including designated gifts)." },
+  "5100": { "code": "5100", "title": "Total expenditures (incl. qualifying disbursements)", "description": "Total of line 4950 plus grants to non-qualified donees (5045) plus gifts to qualified donees (5050)." },
+
+  "5500": { "code": "5500", "title": "Accumulated (permission to accumulate property)", "description": "Amount accumulated during the fiscal period (only for charities with CRA written permission), including income earned on accumulated funds." },
+  "5510": { "code": "5510", "title": "Spent (permission to accumulate property)", "description": "Amount spent during the fiscal period for the purpose covered by CRA permission to accumulate property." },
+
+  "5610": { "code": "5610", "title": "Tuition fees included in receipted gifts", "description": "Total eligible amount of tuition fees included on line 4500 for which official donation receipts were issued." },
+
+  "5750": { "code": "5750", "title": "Approved disbursement quota reduction", "description": "Amount for which the charity received CRA written approval to reduce its disbursement quota for the fiscal period." },
+
+  "5900": { "code": "5900", "title": "Average non-used property value (24 months before period start)", "description": "Average value of property not used directly in charitable activities/administration during the 24 months before the beginning of the fiscal period." },
+  "5910": { "code": "5910", "title": "Average non-used property value (24 months before period end)", "description": "Average value of property not used directly in charitable activities/administration during the 24 months before the end of the fiscal period." }
+}
