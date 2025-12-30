@@ -30,14 +30,42 @@ def render_main_list(merged_df):
     # Financial Filters
     st.sidebar.subheader("Financial Ranges")
     
-    # Helper for sliders
-    def get_slider(label, col):
-        min_val = float(merged_df[col].min())
-        max_val = float(merged_df[col].max())
-        return st.sidebar.slider(label, min_val, max_val, (min_val, max_val))
+    # Helper for explicit range inputs
+    def get_range_input(label, col):
+        # Cast to int to avoid Streamlit type warning with format="%d"
+        min_data = int(float(merged_df[col].min()))
+        max_data = int(float(merged_df[col].max()))
         
-    rev_range = get_slider("Total Revenue", '4700')
-    asset_range = get_slider("Total Assets", '4200')
+        st.sidebar.markdown(f"**{label}**")
+        c1, c2 = st.sidebar.columns(2)
+        
+        # Min Input
+        val_min = c1.number_input(
+            "Min", 
+            min_value=min_data, # Allow negative values based on data
+            max_value=max_data,
+            value=min_data,
+            step=10000,
+            format="%d",
+            key=f"{col}_min"
+        )
+        
+        # Max Input
+        val_max = c2.number_input(
+            "Max", 
+            min_value=min_data, # Allow negative values based on data
+            max_value=max_data, 
+            value=max_data,
+            step=10000,
+            format="%d",
+            key=f"{col}_max"
+        )
+        
+        return val_min, val_max
+        
+    rev_range = get_range_input("Total Revenue", '4700')
+    asset_range = get_range_input("Total Assets", '4200')
+    cash_range = get_range_input("Cash & Short-term", '4100')
     
     # Apply Filters
     filtered_df = merged_df.copy()
@@ -59,7 +87,8 @@ def render_main_list(merged_df):
         
     filtered_df = filtered_df[
         (filtered_df['4700'] >= rev_range[0]) & (filtered_df['4700'] <= rev_range[1]) &
-        (filtered_df['4200'] >= asset_range[0]) & (filtered_df['4200'] <= asset_range[1])
+        (filtered_df['4200'] >= asset_range[0]) & (filtered_df['4200'] <= asset_range[1]) &
+        (filtered_df['4100'] >= cash_range[0]) & (filtered_df['4100'] <= cash_range[1])
     ]
     
     # Render Top Summary Bar
